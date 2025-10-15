@@ -1,29 +1,40 @@
-<h1 align="center">Hi 👋, I'm Stephan</h1>
-<h3 align="center">A passionate software developer from the Netherlands</h3>
+# Hi 👋, I'm Stephan
 
-<p align="left"><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=stephanvs&theme=onedark&margin-w=15&margin-h=15&no-bg=true" alt="Stephanvs" /></a></p>
+_Aerospace-focused software engineer crafting simulation tools and IoT systems from the Netherlands._
 
-- 🔭 I’m currently working on:
-  - ✈️ Training Instructor Operating Station for Flight Simulation Synthetic Training Device Control (@ [ProSim.aero](https://prosim.aero/#training-solutions))
-  - 🚀 Designing & Building a Thrust Vector Controlled Model Rocket ([Simply Rockets](https://simplyrockets.com))
-- ⌛ Some of my (past) work:
+## About
+
+- Architecting microservice-driven systems with a focus on software architecture, functional programming, and composition.
+- Passionate about immersive training experiences and aerospace tinkering—I even type on a 40% Planck keyboard.
+- Fun fact: I wrote an OS kernel once.
+
+## Projects/Work
+
+- **Currently building**
+  - ✈️ Training Instructor Operating Station for Flight Simulation Synthetic Training Device Control at [ProSim.aero](https://prosim.aero/#training-solutions)
+  - 🚀 Thrust Vector Controlled Model Rocket for [Simply Rockets](https://simplyrockets.com)
+- **Previous highlights**
   - ✈️ [Loupedeck Flight Control Deck](https://github.com/Stephanvs/loupedeck-msfs) for Microsoft Flight Simulator 2020
-  - ⚡ IoT Platform for collecting and managing billions of data points from energy meters for [Fudura](https://www.fudura.nl/en/metering-services)
-- 🌱 I’m currently learning **Aerodynamics and Flight characteristics**
-- 👨‍💻 All of my projects are available at [https://stephanvs.com/projects](https://stephanvs.com/projects)
-- 📝 I sometimes write on my [https://stephanvs.com/blog](https://stephanvs.com/blog)
-- ⌨️ I type on a [40% Planck Keyboard](https://stephanvs.com/blog/building-custom-40-ortho-keeb)
-- 💬 Ask me about **μServices, Software Architecture, Functional Programming, Composition**
-- 📫 How to reach me **stephan@hayman.io**
-- ⚡ Fun fact **I wrote an OS kernel once**
+  - ⚡ IoT platform powering energy meter data at [Fudura](https://www.fudura.nl/en/metering-services)
+- Explore more projects at [stephanvs.com/projects](https://stephanvs.com/projects)
+- I occasionally write on [stephanvs.com/blog](https://stephanvs.com/blog)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/stephanvs" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/dev-dot-to.svg" alt="stephanvs" height="30" width="40" /></a>
-<a href="https://twitter.com/stephanvs" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="stephanvs" height="30" width="40" /></a>
-<a href="https://instagram.com/stephanvs" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="stephanvs" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/stephanvs" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/youtube.svg" alt="stephanvs" height="30" width="40" /></a>
+## Learning
+
+- Aerodynamics and flight characteristics
+
+## Contact
+
+- Email: [stephan@hayman.io](mailto:stephan@hayman.io)
+- Twitter: [@stephanvs](https://twitter.com/stephanvs)
+- DEV Community: [dev.to/stephanvs](https://dev.to/stephanvs)
+- YouTube: [youtube.com/c/stephanvs](https://www.youtube.com/c/stephanvs)
+
+## Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=stephanvs&show_icons=true" alt="GitHub statistics for stephanvs" />
 </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=stephanvs&show_icons=true&locale=en&layout=compact&theme=radical" alt="stephanvs" /></p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=stephanvs&show_icons=true&locale=en&theme=radical" alt="stephanvs" /></p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=stephanvs&layout=compact" alt="Top programming languages used by stephanvs on GitHub" />
+</p>
